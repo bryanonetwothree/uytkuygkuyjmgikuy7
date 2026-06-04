@@ -1,0 +1,6 @@
+{
+  "name": "CoachLog",
+  "description": "An Android-style personal gym coaching and workout logger with custom weekly plans, rest timers, weekly check-in summaries, and an integrated AI Coach Chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
